@@ -43,7 +43,7 @@
 
 **方法 1:一行命令(跨 runtime,自动识别)**
 ```bash
-npx skills add <你的GitHub用户名>/yongge-perspective
+npx skills add qq6690876/yongge-perspective
 ```
 
 **方法 2:手动安装**
@@ -59,7 +59,7 @@ clone 到对应 runtime 的 `skills/` 目录:
 | 其他 | clone 到对应 runtime 的 `skills/` 目录 |
 
 ```bash
-git clone https://github.com/<你的GitHub用户名>/yongge-perspective ~/.claude/skills/yongge-perspective
+git clone https://github.com/qq6690876/yongge-perspective ~/.claude/skills/yongge-perspective
 ```
 
 安装后在 Claude Code 里调用:
