@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS temp
+.tmp/
+tmp/
+
+# Skill runtime(避免上传 nuwa 自己的 git 历史)
+.git/
+
+# 临时文件
+*.bak
+*.log
